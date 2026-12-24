@@ -2,13 +2,13 @@
 
 4th year Computer Engineering student at FEU Tech. I like robots, networks, and apps that don't ask you to make an account.
 
-### stuff i made
+### Stuff I made
 
 🍞 **[Crumbs](https://github.com/byte-sizedBurger32/crumbs-desktop)**: tasks, notes, and reminders for Windows. The guy waving up there is PAN. He works here.
 
 🍅 **[Lomodoro](https://github.com/byte-sizedBurger32/Lomodoro)**: a small Pomodoro timer, written in C++ with raylib.
 
-### stuff i made with my groupmates
+### Stuff I made with my groupmates
 
 👁️ **[Eye-Borrow](https://jlc-workspace.vercel.app/#eye-borrow)**: our thesis. It recognizes physics lab equipment just by looking at it.
 
@@ -16,11 +16,11 @@
 
 📍 **[Index 0](https://jlc-workspace.vercel.app/#index-0)**: a map for finding printing shops, study spaces, and dorms around the University Belt.
 
-### stuff i use
+### Stuff I use
 
 `C++` `JavaScript` `Electron` `C#` `React` `Flask` `PostgreSQL` `ESP32`
 
-### also
+### Also
 
 🥉 Bronze medal, Cisco APJC NetAcad Riders 2026
 
