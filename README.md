@@ -7,7 +7,7 @@
 ---
 
 <p align="center">
-  <img src="header.gif" alt="laurenz c, computer engineering. PAN in a space suit, floating past a giant cookie." width="100%">
+  <img src="header.gif" alt="laurenz c, computer engineering. Pixel art me in a space suit, messy black hair and round glasses, floating past a giant cookie." width="100%">
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 ### Projects
 
-- [Crumbs](https://github.com/byte-sizedBurger32/crumbs-desktop), a tasks and notes app for Windows. That's PAN from the app up there.
+- [Crumbs](https://github.com/byte-sizedBurger32/crumbs-desktop), a tasks and notes app for Windows.
 - [Lomodoro](https://github.com/byte-sizedBurger32/Lomodoro), a small Pomodoro timer in C++
 - [Eye-Borrow](https://jlc-workspace.vercel.app/#eye-borrow), our thesis. It recognizes physics lab equipment by sight.
 - [Dash](https://jlc-workspace.vercel.app/#dash), an ESP32 robot with a camera
