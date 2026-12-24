@@ -7,7 +7,7 @@
 ---
 
 <p align="center">
-  <img src="header.gif" alt="laurenz c, computer engineering. Pixel art me in a space suit, messy black hair and round glasses, floating past a giant cookie." width="100%">
+  <img src="header1.gif" alt="laurenz c, computer engineering. Pixel art me in a space suit, messy black hair and round glasses, floating past a giant cookie." width="100%">
 </p>
 
 <p align="center">
